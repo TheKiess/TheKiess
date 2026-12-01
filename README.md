@@ -137,6 +137,12 @@ Stack: C++
 
 Covers sorting algorithms, linked lists, trees, graphs and problems solved on beecrowd.
 
+**Operating Systems Project (Planned)**
+
+> A future project focused on exploring operating system concepts through practical implementation and experiments.
+
+Status: Planned
+
 ---
 
 ## Status
